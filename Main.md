@@ -1,3 +1,4 @@
 Welcome to the study wiki!
-
-* [Home Work](https://github.com/jobchoi/study/wiki/HomeWork)
+- [[Main]]
+- [[Home Work]]
+- * [Home Work](https://github.com/jobchoi/study/wiki/HomeWork)
